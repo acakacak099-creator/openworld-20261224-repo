@@ -1,0 +1,5 @@
+Standing rule from the user (28 Nov 2026): work every free make.fun bounty
+autonomously — scout, research the rules and top board, build fresh code,
+test and mock-judge, verify all checks green, submit, and report only
+results. This entry: best-open-world-game-20261224-0000, an original open
+world game built fresh in this session after the bounty opened.
